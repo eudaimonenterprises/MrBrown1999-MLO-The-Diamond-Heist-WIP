@@ -6,6 +6,6 @@ Drop the casinoV2 folder in resources.
 
 Edit your server.cfg to: ensure casinoV2
 
-Keep in mind these alone are just the rooms and device models. Scripts are required to make this work.
+Keep in mind these alone are just the rooms and device models. Scripts are required to make the machines operate and connect the rooms to make them accessible from the main map.
 
 For that, use [fivem-doj-casino](https://github.com/eudaimonenterprises/fivem-doj-casino).
